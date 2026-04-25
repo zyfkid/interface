@@ -1,0 +1,34 @@
+﻿# Generated/local caches
+**/bin/
+**/obj/
+**/temp_build_verify/
+
+# Unity generated folders
+THUAI9_Unity/Library/
+THUAI9_Unity/Temp/
+THUAI9_Unity/Logs/
+THUAI9_Unity/UserSettings/
+THUAI9_Unity/Obj/
+THUAI9_Unity/Build/
+THUAI9_Unity/Builds/
+
+# Codex / OMX local agent state
+.codex/
+.omx/
+**/.codex/
+**/.omx/
+AGENTS.md
+**/AGENTS.md
+
+# Local planning / generated markdown notes
+*.md
+!README.md
+
+# IDE local state
+.vs/
+**/.vs/
+*.user
+*.suo
+
+# Markdown sidecar metas for excluded local docs
+*.md.meta

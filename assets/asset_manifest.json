@@ -1,0 +1,3018 @@
+[
+  {
+    "path": "Art/Pixel/Tiles/Ground/tile_ground_industrial_01.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Ground",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Ground/tile_ground_industrial_02.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Ground",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Ground/tile_ground_industrial_03.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Ground",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Ground/tile_ground_industrial_04.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Ground",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Ground/tile_ground_industrial_05.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Ground",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Ground/tile_ground_industrial_06.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Ground",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Ground/tile_ground_industrial_07.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Ground",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Ground/tile_ground_industrial_08.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Ground",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Road/tile_road_h.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Road",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Road/tile_road_v.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Road",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Road/tile_road_cross.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Road",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Road/tile_road_corner_ne.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Road",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Road/tile_road_corner_nw.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Road",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Road/tile_road_corner_se.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Road",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Road/tile_road_corner_sw.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Road",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/FactoryZone/tile_factory_zone_01.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/FactoryZone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/FactoryZone/tile_factory_zone_02.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/FactoryZone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/FactoryZone/tile_factory_zone_03.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/FactoryZone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/FactoryZone/tile_factory_zone_04.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/FactoryZone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/ComputeZone/tile_compute_zone_01.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/ComputeZone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/ComputeZone/tile_compute_zone_02.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/ComputeZone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/ComputeZone/tile_compute_zone_03.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/ComputeZone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/ComputeZone/tile_compute_zone_04.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/ComputeZone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/MarketZone/tile_market_zone_01.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/MarketZone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/MarketZone/tile_market_zone_02.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/MarketZone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/MarketZone/tile_market_zone_03.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/MarketZone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/MarketZone/tile_market_zone_04.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/MarketZone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/BushSignal/tile_bush_signal_01.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/BushSignal",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/BushSignal/tile_bush_signal_02.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/BushSignal",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/BushSignal/tile_bush_signal_03.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/BushSignal",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/BushSignal/tile_bush_signal_04.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/BushSignal",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/BushSignal/tile_bush_signal_05.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/BushSignal",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/BushSignal/tile_bush_signal_06.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/BushSignal",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Barrier/tile_resource_depleted_01.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Barrier",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Barrier/tile_resource_depleted_02.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Barrier",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Barrier/tile_resource_depleted_03.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Barrier",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Barrier/tile_barrier_concrete_01.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Barrier",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Barrier/tile_barrier_concrete_02.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Barrier",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Barrier/tile_barrier_concrete_03.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Barrier",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Barrier/tile_barrier_machinery_01.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Barrier",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Barrier/tile_barrier_machinery_02.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Barrier",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Barrier/tile_barrier_machinery_03.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Barrier",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Barrier/tile_barrier_slag_01.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Barrier",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Barrier/tile_barrier_slag_02.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Barrier",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Tiles/Barrier/tile_barrier_slag_03.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Tiles/Barrier",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Products/product_semiconductor.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Products",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Products/product_medicine.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Products",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Products/product_goods.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Products",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Products/product_clothes.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Products",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Products/product_food.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "Products",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/ui_icon_resource.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/ui_icon_compute.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/ui_icon_score.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/ui_icon_factory_hp.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/ui_icon_attack.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/ui_icon_harvest.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/ui_icon_transport.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/ui_icon_occupy.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/ui_icon_repair.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/ui_icon_warning.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/ui_icon_connected.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/ui_icon_disconnected.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Factory/building_factory_neutral.png",
+    "size": [
+      128,
+      128
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Factory",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Factory/building_factory_team_1.png",
+    "size": [
+      128,
+      128
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Factory",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Factory/building_factory_team_1_damaged.png",
+    "size": [
+      128,
+      128
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Factory",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Factory/building_factory_team_2.png",
+    "size": [
+      128,
+      128
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Factory",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Factory/building_factory_team_2_damaged.png",
+    "size": [
+      128,
+      128
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Factory",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Factory/building_factory_team_3.png",
+    "size": [
+      128,
+      128
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Factory",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Factory/building_factory_team_3_damaged.png",
+    "size": [
+      128,
+      128
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Factory",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Factory/building_factory_team_4.png",
+    "size": [
+      128,
+      128
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Factory",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Factory/building_factory_team_4_damaged.png",
+    "size": [
+      128,
+      128
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Factory",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Factory/building_factory_critical.png",
+    "size": [
+      128,
+      128
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Factory",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Factory/building_factory_destroyed.png",
+    "size": [
+      128,
+      128
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Factory",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/ComputeCenter/building_compute_center_neutral.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/ComputeCenter",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/ComputeCenter/building_compute_center_team_1.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/ComputeCenter",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/ComputeCenter/building_compute_center_team_2.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/ComputeCenter",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/ComputeCenter/building_compute_center_team_3.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/ComputeCenter",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/ComputeCenter/building_compute_center_team_4.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/ComputeCenter",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/ComputeCenter/Animation/compute_center_occupy_frame_01.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/ComputeCenter",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/ComputeCenter/Animation/compute_center_occupy_frame_02.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/ComputeCenter",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/ComputeCenter/Animation/compute_center_occupy_frame_03.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/ComputeCenter",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/ComputeCenter/Animation/compute_center_occupy_frame_04.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/ComputeCenter",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Market/building_market_low.png",
+    "size": [
+      96,
+      96
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Market",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Market/building_market_high.png",
+    "size": [
+      96,
+      96
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Market",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Market/Animation/market_trade_frame_01.png",
+    "size": [
+      96,
+      96
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Market",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Market/Animation/market_trade_frame_02.png",
+    "size": [
+      96,
+      96
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Market",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Market/Animation/market_trade_frame_03.png",
+    "size": [
+      96,
+      96
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Market",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Market/Animation/market_trade_frame_04.png",
+    "size": [
+      96,
+      96
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Market",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Resource/building_resource_small.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Resource",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Resource/building_resource_small_half.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Resource",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Resource/building_resource_medium.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Resource",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Resource/building_resource_medium_half.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Resource",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Resource/building_resource_large.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Resource",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Resource/building_resource_large_half.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Resource",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Buildings/Resource/building_resource_depleted.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Buildings/Resource",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_1/unit_autocar_team_1_idle.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_1/unit_autocar_team_1_move.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_1/unit_autocar_team_1_harvest.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_1/unit_autocar_team_1_deliver.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_1/unit_autocar_team_1_hurt.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_1/unit_autocar_team_1_death.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_2/unit_autocar_team_2_idle.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_2/unit_autocar_team_2_move.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_2/unit_autocar_team_2_harvest.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_2/unit_autocar_team_2_deliver.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_2/unit_autocar_team_2_hurt.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_2/unit_autocar_team_2_death.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_3/unit_autocar_team_3_idle.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_3/unit_autocar_team_3_move.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_3/unit_autocar_team_3_harvest.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_3/unit_autocar_team_3_deliver.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_3/unit_autocar_team_3_hurt.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_3/unit_autocar_team_3_death.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_4/unit_autocar_team_4_idle.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_4/unit_autocar_team_4_move.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_4/unit_autocar_team_4_harvest.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_4/unit_autocar_team_4_deliver.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_4/unit_autocar_team_4_hurt.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/AutoCar/team_4/unit_autocar_team_4_death.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/AutoCar",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_1/unit_robot_team_1_idle.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_1/unit_robot_team_1_move.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_1/unit_robot_team_1_attack.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_1/unit_robot_team_1_harvest.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_1/unit_robot_team_1_occupy.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_1/unit_robot_team_1_hurt.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_1/unit_robot_team_1_death.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_2/unit_robot_team_2_idle.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_2/unit_robot_team_2_move.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_2/unit_robot_team_2_attack.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_2/unit_robot_team_2_harvest.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_2/unit_robot_team_2_occupy.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_2/unit_robot_team_2_hurt.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_2/unit_robot_team_2_death.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_3/unit_robot_team_3_idle.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_3/unit_robot_team_3_move.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_3/unit_robot_team_3_attack.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_3/unit_robot_team_3_harvest.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_3/unit_robot_team_3_occupy.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_3/unit_robot_team_3_hurt.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_3/unit_robot_team_3_death.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_4/unit_robot_team_4_idle.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_4/unit_robot_team_4_move.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_4/unit_robot_team_4_attack.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_4/unit_robot_team_4_harvest.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_4/unit_robot_team_4_occupy.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_4/unit_robot_team_4_hurt.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Robot/team_4/unit_robot_team_4_death.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Robot",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_1/unit_drone_team_1_hover.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_1/unit_drone_team_1_move.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_1/unit_drone_team_1_attack.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_1/unit_drone_team_1_scout.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_1/unit_drone_team_1_occupy.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_1/unit_drone_team_1_hurt.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_1/unit_drone_team_1_death.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_2/unit_drone_team_2_hover.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_2/unit_drone_team_2_move.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_2/unit_drone_team_2_attack.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_2/unit_drone_team_2_scout.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_2/unit_drone_team_2_occupy.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_2/unit_drone_team_2_hurt.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_2/unit_drone_team_2_death.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_3/unit_drone_team_3_hover.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_3/unit_drone_team_3_move.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_3/unit_drone_team_3_attack.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_3/unit_drone_team_3_scout.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_3/unit_drone_team_3_occupy.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_3/unit_drone_team_3_hurt.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_3/unit_drone_team_3_death.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_4/unit_drone_team_4_hover.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_4/unit_drone_team_4_move.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_4/unit_drone_team_4_attack.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_4/unit_drone_team_4_scout.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_4/unit_drone_team_4_occupy.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_4/unit_drone_team_4_hurt.png",
+    "size": [
+      256,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "4 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/Units/Drone/team_4/unit_drone_team_4_death.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "Units/Drone",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/VFX/hit_spark/vfx_hit_spark.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/hit_spark",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/VFX/harvest/vfx_harvest.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/harvest",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/VFX/occupy_ring/vfx_occupy_ring.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/occupy_ring",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/VFX/repair/vfx_repair.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/repair",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/VFX/trade/vfx_trade.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/trade",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/VFX/explosion/vfx_explosion.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/explosion",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/VFX/compute_flow/vfx_compute_flow.png",
+    "size": [
+      384,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/compute_flow",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": "6 frames, 64x64 each"
+  },
+  {
+    "path": "Art/Pixel/UI/Buttons/ui_button_play.png",
+    "size": [
+      64,
+      24
+    ],
+    "mode": "RGBA",
+    "category": "UI/Buttons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Buttons/ui_button_pause.png",
+    "size": [
+      64,
+      24
+    ],
+    "mode": "RGBA",
+    "category": "UI/Buttons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Buttons/ui_button_stop.png",
+    "size": [
+      64,
+      24
+    ],
+    "mode": "RGBA",
+    "category": "UI/Buttons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Buttons/ui_button_prev.png",
+    "size": [
+      64,
+      24
+    ],
+    "mode": "RGBA",
+    "category": "UI/Buttons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Buttons/ui_button_next.png",
+    "size": [
+      64,
+      24
+    ],
+    "mode": "RGBA",
+    "category": "UI/Buttons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Buttons/ui_button_load.png",
+    "size": [
+      64,
+      24
+    ],
+    "mode": "RGBA",
+    "category": "UI/Buttons",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Panels/ui_panel_dark_96x32.png",
+    "size": [
+      96,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Panels",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Panels/ui_panel_dark_160x64.png",
+    "size": [
+      160,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "UI/Panels",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Panels/ui_panel_team_card.png",
+    "size": [
+      128,
+      48
+    ],
+    "mode": "RGBA",
+    "category": "UI/Panels",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Panels/ui_tooltip_panel.png",
+    "size": [
+      96,
+      48
+    ],
+    "mode": "RGBA",
+    "category": "UI/Panels",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Replay/ui_replay_progress_bg.png",
+    "size": [
+      192,
+      16
+    ],
+    "mode": "RGBA",
+    "category": "UI/Replay",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Replay/ui_replay_progress_fill.png",
+    "size": [
+      192,
+      16
+    ],
+    "mode": "RGBA",
+    "category": "UI/Replay",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Replay/ui_replay_progress_knob.png",
+    "size": [
+      12,
+      20
+    ],
+    "mode": "RGBA",
+    "category": "UI/Replay",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Preview/preview_buildings_icons.png",
+    "size": [
+      640,
+      640
+    ],
+    "mode": "RGB",
+    "category": "Preview",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Preview/preview_tiles.png",
+    "size": [
+      640,
+      552
+    ],
+    "mode": "RGB",
+    "category": "Preview",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Preview/preview_units_vfx.png",
+    "size": [
+      640,
+      992
+    ],
+    "mode": "RGB",
+    "category": "Preview",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/Tech/ui_icon_tech_cost_saving.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons/Tech",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/Tech/ui_icon_tech_efficiency.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons/Tech",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/Tech/ui_icon_tech_marketing.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons/Tech",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/Tech/ui_icon_tech_durability.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons/Tech",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/Tech/ui_icon_tech_combat.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons/Tech",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/Tech/ui_icon_tech_parallel_lines.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons/Tech",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/Tech/ui_icon_tech_path_optimization.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons/Tech",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/Tech/ui_icon_tech_market_analysis.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons/Tech",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/Tech/ui_icon_tech_compute_expand.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons/Tech",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/Status/ui_icon_price_up.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons/Status",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/Status/ui_icon_price_down.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons/Status",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/Status/ui_icon_price_saturated.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons/Status",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/Status/ui_icon_resource_depleted.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons/Status",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Icons/Status/ui_icon_file_error.png",
+    "size": [
+      32,
+      32
+    ],
+    "mode": "RGBA",
+    "category": "UI/Icons/Status",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/VFX/Selection/vfx_unit_selection_team_1.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/Selection",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/VFX/Selection/vfx_building_selection_team_1.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/Selection",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/VFX/Selection/vfx_spawn_ring_team_1.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/Selection",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/VFX/Selection/vfx_unit_selection_team_2.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/Selection",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/VFX/Selection/vfx_building_selection_team_2.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/Selection",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/VFX/Selection/vfx_spawn_ring_team_2.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/Selection",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/VFX/Selection/vfx_unit_selection_team_3.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/Selection",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/VFX/Selection/vfx_building_selection_team_3.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/Selection",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/VFX/Selection/vfx_spawn_ring_team_3.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/Selection",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/VFX/Selection/vfx_unit_selection_team_4.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/Selection",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/VFX/Selection/vfx_building_selection_team_4.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/Selection",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/VFX/Selection/vfx_spawn_ring_team_4.png",
+    "size": [
+      64,
+      64
+    ],
+    "mode": "RGBA",
+    "category": "VFX/Selection",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Screens/ui_main_menu_bg.png",
+    "size": [
+      320,
+      180
+    ],
+    "mode": "RGBA",
+    "category": "UI/Screens",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Screens/ui_loading_bg.png",
+    "size": [
+      320,
+      180
+    ],
+    "mode": "RGBA",
+    "category": "UI/Screens",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Screens/ui_victory_panel.png",
+    "size": [
+      192,
+      112
+    ],
+    "mode": "RGBA",
+    "category": "UI/Screens",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Screens/ui_defeat_panel.png",
+    "size": [
+      192,
+      112
+    ],
+    "mode": "RGBA",
+    "category": "UI/Screens",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Screens/ui_ranking_panel.png",
+    "size": [
+      192,
+      112
+    ],
+    "mode": "RGBA",
+    "category": "UI/Screens",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Panels/ui_minimap_border.png",
+    "size": [
+      128,
+      128
+    ],
+    "mode": "RGBA",
+    "category": "UI/Panels",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Panels/ui_event_log_panel.png",
+    "size": [
+      192,
+      96
+    ],
+    "mode": "RGBA",
+    "category": "UI/Panels",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  },
+  {
+    "path": "Art/Pixel/UI/Panels/ui_match_summary_panel.png",
+    "size": [
+      192,
+      96
+    ],
+    "mode": "RGBA",
+    "category": "UI/Panels",
+    "recommendedPixelsPerUnit": 32,
+    "filterMode": "Point",
+    "compression": "None",
+    "notes": ""
+  }
+]
