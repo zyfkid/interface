@@ -1,10 +1,23 @@
-# .vs, .vscode must be ignored
+# IDE / OS
 .vs/
 .vscode/
 .idea/
-logs/
 .DS_Store
- 
- # .NET build outputs
- [Bb]in/
- [Oo]bj/
+
+# Local agent/runtime state
+.omx/
+
+# Logs
+logs/
+Logs/
+
+# .NET build outputs
+**/[Bb]in/
+**/[Oo]bj/
+
+# Unity generated state
+interface/THUAI9_Unity/Library/
+interface/THUAI9_Unity/Temp/
+interface/THUAI9_Unity/Logs/
+interface/THUAI9_Unity/UserSettings/
+interface/THUAI9_Unity/.codex/

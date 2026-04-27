@@ -1,0 +1,174 @@
+{
+  "source": "D:\\MyPro\\THUAI\\THUAI9\\interface\\THUAI9_Unity\\Assets\\THUAI9_PixelAssets\\Art\\Pixel\\Units\\GeneratedRoleIcons\\generated_role_icons_sheet_alpha.png",
+  "backup": "D:\\MyPro\\THUAI\\THUAI9_icon_backup_20260427-013044",
+  "targets": [
+    {
+      "name": "unit_autocar_team_1_compact.png",
+      "source_box": [
+        42,
+        127,
+        288,
+        366
+      ],
+      "resized": [
+        31,
+        30
+      ],
+      "bytes": 2196
+    },
+    {
+      "name": "unit_autocar_team_2_compact.png",
+      "source_box": [
+        341,
+        126,
+        587,
+        368
+      ],
+      "resized": [
+        31,
+        30
+      ],
+      "bytes": 2223
+    },
+    {
+      "name": "unit_autocar_team_3_compact.png",
+      "source_box": [
+        641,
+        126,
+        888,
+        368
+      ],
+      "resized": [
+        31,
+        30
+      ],
+      "bytes": 2247
+    },
+    {
+      "name": "unit_autocar_team_4_compact.png",
+      "source_box": [
+        947,
+        126,
+        1194,
+        370
+      ],
+      "resized": [
+        31,
+        31
+      ],
+      "bytes": 2239
+    },
+    {
+      "name": "unit_drone_team_1_compact.png",
+      "source_box": [
+        14,
+        528,
+        303,
+        707
+      ],
+      "resized": [
+        31,
+        18
+      ],
+      "bytes": 1359
+    },
+    {
+      "name": "unit_drone_team_2_compact.png",
+      "source_box": [
+        313,
+        530,
+        600,
+        711
+      ],
+      "resized": [
+        31,
+        18
+      ],
+      "bytes": 1373
+    },
+    {
+      "name": "unit_drone_team_3_compact.png",
+      "source_box": [
+        622,
+        530,
+        908,
+        712
+      ],
+      "resized": [
+        31,
+        20
+      ],
+      "bytes": 1504
+    },
+    {
+      "name": "unit_drone_team_4_compact.png",
+      "source_box": [
+        932,
+        534,
+        1219,
+        717
+      ],
+      "resized": [
+        31,
+        20
+      ],
+      "bytes": 1563
+    },
+    {
+      "name": "unit_robot_team_1_compact.png",
+      "source_box": [
+        33,
+        814,
+        262,
+        1099
+      ],
+      "resized": [
+        25,
+        31
+      ],
+      "bytes": 1899
+    },
+    {
+      "name": "unit_robot_team_2_compact.png",
+      "source_box": [
+        335,
+        818,
+        563,
+        1104
+      ],
+      "resized": [
+        25,
+        31
+      ],
+      "bytes": 1920
+    },
+    {
+      "name": "unit_robot_team_3_compact.png",
+      "source_box": [
+        643,
+        822,
+        870,
+        1106
+      ],
+      "resized": [
+        25,
+        31
+      ],
+      "bytes": 1922
+    },
+    {
+      "name": "unit_robot_team_4_compact.png",
+      "source_box": [
+        948,
+        827,
+        1177,
+        1111
+      ],
+      "resized": [
+        25,
+        31
+      ],
+      "bytes": 1926
+    }
+  ]
+}
